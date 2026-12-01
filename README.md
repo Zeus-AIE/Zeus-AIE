@@ -80,7 +80,9 @@ A results-driven **AI Engineer & Systems Developer** and Computer Science gradua
   * **HoK-Translator (Honor of Kings Screen Translator)**: Real-time Android screen translation application for *Honor of Kings (Vương Giả Vinh Diệu)* utilizing **Google ML Kit (On-Device Chinese OCR)**, **Gemini Flash AI**, and an offline **MOBA Domain Dictionary**. Features floating bubble controls and non-intrusive transparent HUD overlay.  
     ➔ [Source Code](https://github.com/Zeus-AIE/HoK-Translator) • [Download APK](https://github.com/Zeus-AIE/HoK-Translator/releases/latest) • [Documentation](https://github.com/Zeus-AIE/HoK-Translator#readme)
 
-  * **Doubao Vietnamese Auto-Translator (Chrome Extension)** — A **Manifest V3** extension that localizes the Doubao web interface and translates conversations between Vietnamese and Chinese. It uses Chrome’s on-device Translator when available, with a Google Translate fallback and optional Gemini support for outgoing messages. *Private repository.*
+  * **Doubao Vietnamese Auto-Translator (Chrome Extension)** — A **Manifest V3** extension that localizes the Doubao web interface and translates conversations between Vietnamese and Chinese. It uses Chrome’s on-device Translator when available, with a Google Translate fallback and optional Gemini support for outgoing messages.
+
+    ➔ [Source Code](https://github.com/Zeus-AIE/doubao-vn-translator) • [Installation Guide](https://github.com/Zeus-AIE/doubao-vn-translator/blob/main/README.md)
 
 </details>
 
